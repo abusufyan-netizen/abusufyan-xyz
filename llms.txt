@@ -1,16 +1,19 @@
 # Abu Sufyan - Founder, Netizen Labs
 > Abu Sufyan is the founder of Netizen Labs, a solo studio in Lahore, Pakistan, building free tools, content sites, and video channels.
 
-This site is his personal hub: portfolio, services, and CV.
+This site is his personal hub: portfolio, services, and CV. 15 live projects are listed on the homepage: 7 flagships and 8 experiments (as of December 2026).
 
-## Featured Projects
+## Flagships
 - **WebToolkit Pro** (wtkpro.site): 160 free developer tools, client-side and privacy-first.
-- **Severance Calculator** (severancecalculator.xyz): Global labor law tool.
-- **TradeConvert** (tradeconvert.pro): Professional construction converters.
-- **Route & Rucksack** (routeandrucksack.site): Hiking gear guides and Pakistan trekking routes.
-- **Small Space Sorted** (smallspacesorted.site): Small-home organization for renters.
-- **Counting The Cold**: Animated survival-story channel on YouTube and Facebook.
 - **Netizen Labs** (netizenlabs.online): The studio behind the tools, sites, and channels.
+- **Severance Calculator** (severancecalculator.xyz): Severance and gratuity calculations across 30+ countries.
+- **TradeConvert** (tradeconvert.pro): Mobile-first construction and trade converters.
+- **Route & Rucksack** (routeandrucksack.site): Hiking gear guides and Pakistan trekking routes; 12 guides live as of 22 Dec 2026, publishing Tue + Fri.
+- **Small Space Sorted** (smallspacesorted.site): Small-home organization for renters; 24 articles live as of 22 Dec 2026, publishing 3/day.
+- **Counting The Cold** (youtube.com/@CountingTheCold): Animated survival-story channel on YouTube and Facebook; Episode 1 published 21 Dec 2026.
+
+## Experiments & Smaller Tools
+- **CrawlScope** (crawl-scope.vercel.app), **Niche Storefront Dashboard** (curated-roan.vercel.app), **QueryPerf** (queryperf.vercel.app), **Studio Context Catalog** (studio-context-catalog.vercel.app), **SLA Breach Calculator** (slabreachcalculator.site), **StudyNova** (getstudynova.online), **Quran Tracker** (quranhub.xyz), **Freelance Tax Calculator** (taxforfreelancers.online).
 
 ## Content Access
 - **Portfolio Index**: `/`

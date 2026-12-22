@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abu Sufyan | Founder, Netizen Labs | 11 Live Projects</title>
+<title>Abu Sufyan | Founder, Netizen Labs | 15 Live Projects</title>
 <meta name="description" content="Abu Sufyan is the founder of Netizen Labs in Lahore, Pakistan — building free tools (WebToolkit Pro, 160 tools), content sites, and video channels. No sign-ups. No paywalls.">
 <meta name="keywords" content="Abu Sufyan, Solo Maker, Tool Builder, Lahore Developer, Pakistan, Global Severance Calculator, WebToolkit Pro, TradeConvert, Free Online Tools, Indie Maker, Developer Portfolio">
 <meta name="author" content="Abu Sufyan">
@@ -16,7 +16,7 @@
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abusufyan.xyz/">
-<meta property="og:title" content="Abu Sufyan | Founder, Netizen Labs | 11 Live Projects">
+<meta property="og:title" content="Abu Sufyan | Founder, Netizen Labs | 15 Live Projects">
 <meta property="og:description" content="Abu Sufyan is the founder of Netizen Labs in Lahore, Pakistan — building free tools (WebToolkit Pro, 160 tools), content sites, and video channels. No sign-ups. No paywalls.">
 <meta property="og:image" content="https://abusufyan.xyz/og-image.jpg">
 <meta property="og:site_name" content="Abu Sufyan — Founder, Netizen Labs">
@@ -24,7 +24,7 @@
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://abusufyan.xyz/">
-<meta name="twitter:title" content="Abu Sufyan — 11 Live Projects. 160+ Free Tools. One Maker.">
+<meta name="twitter:title" content="Abu Sufyan — 15 Live Projects. 160+ Free Tools. One Maker.">
 <meta name="twitter:description" content="Founder of Netizen Labs, Lahore. Free tools, content sites, and video channels — no sign-up, just answers.">
 <meta name="twitter:image" content="https://abusufyan.xyz/og-image.jpg">
 
@@ -54,8 +54,11 @@
   "knowsAbout": ["Web Development", "SEO Tools", "HR Tools", "Finance Tools", "Developer Utilities"],
   "owns": [
     {"@type": "WebSite", "name": "WebToolkit Pro", "url": "https://wtkpro.site"},
+    {"@type": "Organization", "name": "Netizen Labs", "url": "https://netizenlabs.online"},
     {"@type": "WebSite", "name": "Severance Calculator", "url": "https://severancecalculator.xyz"},
     {"@type": "WebSite", "name": "TradeConvert", "url": "https://tradeconvert.pro"},
+    {"@type": "WebSite", "name": "Route & Rucksack", "url": "https://routeandrucksack.site"},
+    {"@type": "WebSite", "name": "Small Space Sorted", "url": "https://smallspacesorted.site"},
     {"@type": "WebSite", "name": "SLA Breach Calculator", "url": "https://slabreachcalculator.site"},
     {"@type": "WebSite", "name": "CrawlScope", "url": "https://crawl-scope.vercel.app/"}
   ]
@@ -450,9 +453,6 @@ nav.scrolled{
 }
 
 /* ── COUNTER ── */
-.pn[data-count]{
-  display:block;
-}
 
 /* ── HERO HEADING PARALLAX TARGET ── */
 .hero-h{will-change:transform}
@@ -506,6 +506,32 @@ nav.scrolled{
 .impact-quote { font-size: 16px; color: var(--text); line-height: 1.7; font-style: italic; }
 @media(max-width: 700px) { .impact-grid { grid-template-columns: 1fr; } }
 
+
+/* ── BATCH 2: FLAGSHIPS + EXPERIMENTS ── */
+.flag-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.flag-card{background:var(--surface);border:1px solid var(--border);border-radius:4px;padding:28px;display:flex;flex-direction:column;min-height:100%}
+.flag-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.flag-domain{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent2);text-decoration:none;word-break:break-all}
+.flag-domain:hover{text-decoration:underline}
+.flag-status{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);border:1px solid var(--border);padding:3px 9px;border-radius:2px;white-space:nowrap}
+.flag-card h3{font-family:'Playfair Display',serif;font-size:clamp(24px,3vw,32px);line-height:1.1;margin-bottom:12px}
+.flag-card h3 a{color:var(--text);text-decoration:none}
+.flag-card h3 a:hover{color:var(--accent2)}
+.flag-desc{font-size:15px;color:var(--muted);line-height:1.75;margin-bottom:20px}
+.flag-meta{margin-top:auto;border-top:1px solid var(--border)}
+.flag-meta div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--border);font-size:13px}
+.flag-meta div:last-child{border-bottom:none;padding-bottom:0}
+.flag-meta span{color:var(--faint);font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding-top:2px}
+.flag-meta strong{color:var(--text);font-weight:600;text-align:right}
+.exp-hdr{margin-top:56px;padding-bottom:14px;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.exp-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.exp-list li{border-bottom:1px solid var(--border);padding:18px 0}
+.exp-list a{color:var(--text);font-weight:600;text-decoration:none;font-size:16px}
+.exp-list a:hover{color:var(--accent2)}
+.exp-list p{font-size:13px;color:var(--muted);line-height:1.65;margin-top:5px}
+.exp-dom{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--faint);display:block;margin-top:5px;word-break:break-all}
+@media(max-width:820px){.flag-grid{grid-template-columns:1fr}.exp-list{grid-template-columns:1fr}}
+@media(max-width:600px){.flag-card{padding:22px}.flag-meta div{flex-direction:column;gap:3px}.flag-meta strong{text-align:left}}
 </style>
 
 <!-- FAQ Schema -->
@@ -575,7 +601,7 @@ nav.scrolled{
   </div>
   <div class="hero-proof reveal" data-delay="3">
     <span><strong>160</strong> free tools</span>
-    <span><strong>11</strong> live projects</span>
+    <span><strong>15</strong> live projects</span>
     <span><strong>3</strong> content &amp; video brands</span>
   </div>
 </div>
@@ -584,65 +610,84 @@ nav.scrolled{
 
 <!-- STATS -->
 <div class="stats">
-  <div class="stat reveal" data-delay="0"><div class="stat-n" data-count="11" data-suffix="">11</div><div class="stat-l">Live Projects</div></div>
-  <div class="stat reveal" data-delay="1"><div class="stat-n" data-count="160" data-suffix="+">160+</div><div class="stat-l">Free Tools Live</div></div>
-  <div class="stat reveal" data-delay="2"><div class="stat-n" data-count="30" data-suffix="+">30+</div><div class="stat-l">Countries Covered</div></div>
-  <div class="stat reveal" data-delay="3"><div class="stat-n" data-count="50" data-suffix="+">50+</div><div class="stat-l">SEO Articles</div></div>
+  <div class="stat reveal" data-delay="0"><div class="stat-n">15</div><div class="stat-l">Live Projects Listed Below</div></div>
+  <div class="stat reveal" data-delay="1"><div class="stat-n">160</div><div class="stat-l">Free Tools on WebToolkit Pro</div></div>
+  <div class="stat reveal" data-delay="2"><div class="stat-n">30+</div><div class="stat-l">Countries in Severance Calculator</div></div>
+  <div class="stat reveal" data-delay="3"><div class="stat-n">36</div><div class="stat-l">Guides &amp; Articles, Dec 2026</div></div>
 </div>
 
 <!-- TOOLS -->
 <section class="section" id="tools">
   <div class="sec-hdr">
     <h2 class="sec-title" style="margin:0;display:inline;font-size:inherit;letter-spacing:inherit;text-transform:inherit;">What do I build?</h2>
-    <span class="sec-count">11 items</span>
+    <span class="sec-count">7 flagships + 8 experiments</span>
   </div>
 
-  <div class="story-listing" style="margin-top:40px">
-    <div class="story-item reveal" data-delay="1">
+  <div class="flag-grid">
+    <article class="flag-card reveal" data-delay="0">
+      <div class="flag-top"><a class="flag-domain" href="https://wtkpro.site" target="_blank" rel="noopener">wtkpro.site</a><span class="flag-status">Live</span></div>
       <h3><a href="https://wtkpro.site" target="_blank" rel="noopener">WebToolkit Pro ↗</a></h3>
-      <p>I got tired of pasting sensitive JSON payloads into random ad-filled sites just to format them. So I built a client-side only toolkit. No servers, no data logging. It started with 12 utilities and has organically grown to 160+ tools used by developers and writers daily.</p>
-    </div>
-    <div class="story-item reveal" data-delay="2">
+      <p class="flag-desc">I got tired of pasting sensitive JSON payloads into random ad-filled sites just to format them. So I built a client-side-only toolkit: no servers logging your data, no sign-up. It started with 12 utilities and grew into the flagship.</p>
+      <div class="flag-meta"><div><span>Role</span><strong>Founder, builder</strong></div><div><span>Proof</span><strong>160 free tools, client-side</strong></div></div>
+    </article>
+
+    <article class="flag-card reveal" data-delay="1">
+      <div class="flag-top"><a class="flag-domain" href="https://netizenlabs.online" target="_blank" rel="noopener">netizenlabs.online</a><span class="flag-status">Live studio</span></div>
+      <h3><a href="https://netizenlabs.online" target="_blank" rel="noopener">Netizen Labs ↗</a></h3>
+      <p class="flag-desc">The solo studio behind the tools, content sites, and video channels on this page. One person in Lahore building and running the whole network, in public.</p>
+      <div class="flag-meta"><div><span>Role</span><strong>Founder</strong></div><div><span>Proof</span><strong>Tools + 2 content sites + video channels</strong></div></div>
+    </article>
+
+    <article class="flag-card reveal" data-delay="0">
+      <div class="flag-top"><a class="flag-domain" href="https://severancecalculator.xyz" target="_blank" rel="noopener">severancecalculator.xyz</a><span class="flag-status">Live</span></div>
       <h3><a href="https://severancecalculator.xyz" target="_blank" rel="noopener">Severance Calculator ↗</a></h3>
-      <p>I couldn't find a clean severance calculator for Pakistan that didn't require an email sign-up. I built one in a weekend. Then HR managers started asking for UAE, then the UK, then the US. It now covers 30+ countries with official 2026 labor law formulas and gets used globally every single day.</p>
-    </div>
-    <div class="story-item reveal" data-delay="3">
+      <p class="flag-desc">I couldn't find a clean severance calculator for Pakistan that didn't demand an email sign-up, so I built one. Then came requests for the UAE, the UK, the US — it now applies official labor-law formulas country by country.</p>
+      <div class="flag-meta"><div><span>Role</span><strong>Founder, builder</strong></div><div><span>Proof</span><strong>30+ countries covered</strong></div></div>
+    </article>
+
+    <article class="flag-card reveal" data-delay="1">
+      <div class="flag-top"><a class="flag-domain" href="https://tradeconvert.pro" target="_blank" rel="noopener">tradeconvert.pro</a><span class="flag-status">Live</span></div>
       <h3><a href="https://tradeconvert.pro" target="_blank" rel="noopener">TradeConvert ↗</a></h3>
-      <p>Construction workers and engineers spend hours looking at unreadable PDF conversion tables on job sites. TradeConvert turns NIST-verified technical reference data into a clean, mobile-first interface they can actually tap with gloves on.</p>
-    </div>
-    <div class="story-item reveal" data-delay="4">
-      <h3><a href="https://slabreachcalculator.site/" target="_blank" rel="noopener">SLA Breach Calculator ↗</a></h3>
-      <p>Computing financial penalties and service credits for B2B IT contracts is a nightmare of spreadsheet formulas. I built this to instantly calculate uptime shortfalls for procurement teams and IT managers so they don't have to hire expensive consultants.</p>
-    </div>
-    <div class="story-item reveal" data-delay="5">
-      <h3><a href="https://crawl-scope.vercel.app/" target="_blank" rel="noopener">CrawlScope ↗</a></h3>
-      <p>As AI started scraping the web, I needed a way to audit how GPTBot and Anthropic actually read my sites. CrawlScope is a dashboard that simulates AI crawlers and checks your robots.txt defenses. Built primarily for technical SEOs.</p>
-    </div>
-    <div class="story-item reveal" data-delay="6">
-      <h3><a href="https://curated-roan.vercel.app/" target="_blank" rel="noopener">Niche Storefront Dashboard ↗</a></h3>
-      <p>A high-density administrative backend for specialized e-commerce. Built on the bleeding edge using TanStack Start (React 19) and PostgreSQL, it handles dynamic inventory, complex <code>zod</code> validations, and interactive sales analytics through a clean Radix UI architecture.</p>
-    </div>
-    <div class="story-item reveal" data-delay="7">
-      <h3><a href="https://queryperf.vercel.app/" target="_blank" rel="noopener">QueryPerf ↗</a></h3>
-      <p>A high-performance data querying dashboard built with Next.js App Router. I designed it specifically for deep system analytics and technical readability. It streams complex datasets from Server Components straight to heavily optimized Client Component data tables and charts.</p>
-    </div>
-    <div class="story-item reveal" data-delay="8">
-      <h3><a href="https://studio-context-catalog.vercel.app/" target="_blank" rel="noopener">Studio Context Catalog ↗</a></h3>
-      <p>Managing state drift and distributing context boundaries across teams is complex. I engineered this internal technical engine to solve ContextOps securely. Built on Next.js 15 with multi-tenant Supabase Auth/RLS and custom API routing, it demonstrates how to handle strict data boundaries and complex architectural workflows at scale.</p>
-    </div>
-    <div class="story-item reveal" data-delay="9">
-      <h3><a href="https://getstudynova.online" target="_blank" rel="noopener">StudyNova ↗</a></h3>
-      <p>A comprehensive learning platform for students featuring GPA calculators, exam countdowns, and printable planners. Built to replace cluttered ad-filled student portals with clean, instant utilities.</p>
-    </div>
-    <div class="story-item reveal" data-delay="10">
-      <h3><a href="https://quranhub.xyz" target="_blank" rel="noopener">Quran Tracker ↗</a></h3>
-      <p>A privacy-first Islamic reading tracker. Built for readers to log their progress and earn badges without their reading habits being tracked or stored on external servers.</p>
-    </div>
-    <div class="story-item reveal" data-delay="11">
-      <h3><a href="https://taxforfreelancers.online" target="_blank" rel="noopener">Freelance Tax Calculator ↗</a></h3>
-      <p>A financial suite for independent professionals. Calculates exact take-home pay by modeling 1099 taxes, platform fees, and complex US self-employment tax rules.</p>
-    </div>
+      <p class="flag-desc">Construction workers and engineers were reading unreadable PDF conversion tables on job sites. TradeConvert turns verified technical reference data into a clean, mobile-first interface they can actually tap with gloves on.</p>
+      <div class="flag-meta"><div><span>Role</span><strong>Founder, builder</strong></div><div><span>Proof</span><strong>Mobile-first trade converters, live</strong></div></div>
+    </article>
+
+    <article class="flag-card reveal" data-delay="0">
+      <div class="flag-top"><a class="flag-domain" href="https://routeandrucksack.site" target="_blank" rel="noopener">routeandrucksack.site</a><span class="flag-status">Publishing Tue + Fri</span></div>
+      <h3><a href="https://routeandrucksack.site" target="_blank" rel="noopener">Route &amp; Rucksack ↗</a></h3>
+      <p class="flag-desc">Hiking gear guides and Pakistan trekking routes — smarter gear choices and better trails, researched honestly with no invented hands-on testing claims. Launched 20 December 2026.</p>
+      <div class="flag-meta"><div><span>Role</span><strong>Founder, editor</strong></div><div><span>Proof</span><strong>12 guides live, as of Dec 2026</strong></div></div>
+    </article>
+
+    <article class="flag-card reveal" data-delay="1">
+      <div class="flag-top"><a class="flag-domain" href="https://smallspacesorted.site" target="_blank" rel="noopener">smallspacesorted.site</a><span class="flag-status">Publishing 3 / day</span></div>
+      <h3><a href="https://smallspacesorted.site" target="_blank" rel="noopener">Small Space Sorted ↗</a></h3>
+      <p class="flag-desc">Small-home organization for US renters: storage and organizing guides with verified product picks and real photography — no invented prices, no fake testing claims.</p>
+      <div class="flag-meta"><div><span>Role</span><strong>Founder, publisher</strong></div><div><span>Proof</span><strong>24 articles live, as of Dec 2026</strong></div></div>
+    </article>
+
+    <article class="flag-card reveal" data-delay="0">
+      <div class="flag-top"><a class="flag-domain" href="https://www.youtube.com/@CountingTheCold" target="_blank" rel="noopener">youtube.com/@CountingTheCold</a><span class="flag-status">Publishing</span></div>
+      <h3><a href="https://www.youtube.com/@CountingTheCold" target="_blank" rel="noopener">Counting The Cold ↗</a></h3>
+      <p class="flag-desc">Animated survival stories, built frame by frame from illustrated stills — a long episode every few days plus Shorts, on YouTube and Facebook. Episode 1 published 21 December 2026.</p>
+      <div class="flag-meta"><div><span>Role</span><strong>Creator, producer</strong></div><div><span>Proof</span><strong>Episode 1 + Shorts live, Dec 2026</strong></div></div>
+    </article>
   </div>
+
+  <div class="exp-hdr">
+    <span class="sec-title">Experiments &amp; smaller tools</span>
+    <span class="sec-count">Live, smaller scope</span>
+  </div>
+  <ul class="exp-list">
+    <li><a href="https://crawl-scope.vercel.app/" target="_blank" rel="noopener">CrawlScope ↗</a><p>Audits how AI crawlers such as GPTBot read a site, and checks robots.txt defenses. Built for technical SEOs.</p><span class="exp-dom">crawl-scope.vercel.app</span></li>
+    <li><a href="https://curated-roan.vercel.app/" target="_blank" rel="noopener">Niche Storefront Dashboard ↗</a><p>High-density admin backend for specialized e-commerce: dynamic inventory, validation, sales analytics.</p><span class="exp-dom">curated-roan.vercel.app</span></li>
+    <li><a href="https://queryperf.vercel.app/" target="_blank" rel="noopener">QueryPerf ↗</a><p>Data-querying dashboard for system analytics, streaming datasets into optimized tables and charts.</p><span class="exp-dom">queryperf.vercel.app</span></li>
+    <li><a href="https://studio-context-catalog.vercel.app/" target="_blank" rel="noopener">Studio Context Catalog ↗</a><p>Internal engine for managing context boundaries across teams, with strict data-boundary controls.</p><span class="exp-dom">studio-context-catalog.vercel.app</span></li>
+    <li><a href="https://slabreachcalculator.site/" target="_blank" rel="noopener">SLA Breach Calculator ↗</a><p>Calculates uptime shortfalls, penalties, and service credits for B2B IT contracts.</p><span class="exp-dom">slabreachcalculator.site</span></li>
+    <li><a href="https://getstudynova.online" target="_blank" rel="noopener">StudyNova ↗</a><p>Student utilities: GPA calculators, exam countdowns, and printable planners without the clutter.</p><span class="exp-dom">getstudynova.online</span></li>
+    <li><a href="https://quranhub.xyz" target="_blank" rel="noopener">Quran Tracker ↗</a><p>Privacy-first reading tracker: log progress and earn badges without habits stored on external servers.</p><span class="exp-dom">quranhub.xyz</span></li>
+    <li><a href="https://taxforfreelancers.online" target="_blank" rel="noopener">Freelance Tax Calculator ↗</a><p>Take-home pay modeling for independent professionals: 1099 taxes, platform fees, self-employment rules.</p><span class="exp-dom">taxforfreelancers.online</span></li>
+  </ul>
 </section>
 
 <div class="div"></div>
@@ -651,22 +696,29 @@ nav.scrolled{
 <section class="section" id="proof">
   <div class="sec-hdr">
     <h2 class="sec-title" style="margin:0;display:inline;font-size:inherit;letter-spacing:inherit;text-transform:inherit;">What is the impact?</h2>
-    <span class="sec-count">Social proof</span>
+    <span class="sec-count">Proof, dated Dec 2026</span>
   </div>
 
-  <p style="font-size:14px;color:var(--muted);margin-top:20px;font-style:italic">Illustrative Use Cases:</p>
-  <div class="impact-grid" style="margin-top:16px">
+  <div class="impact-grid" style="margin-top:40px">
     <div class="impact-item reveal" data-delay="0">
-      <div class="impact-quote">"An HR manager in Qatar used the Severance Calculator at 2am to figure out a payout. That's the product."</div>
+      <div class="pn">160</div>
+      <div class="pl">Free tools on WebToolkit Pro</div>
+      <p class="ps">Client-side, no sign-up — wtkpro.site</p>
     </div>
     <div class="impact-item reveal" data-delay="1">
-      <div class="impact-quote">"TradeConvert is actively bookmarked on iPads at construction sites because the official reference PDFs are unreadable on mobile."</div>
+      <div class="pn">30+</div>
+      <div class="pl">Countries in Severance Calculator</div>
+      <p class="ps">Official labor-law formulas — severancecalculator.xyz</p>
     </div>
     <div class="impact-item reveal" data-delay="2">
-      <div class="impact-quote">"A developer formatted a sensitive JWT token on WebToolkit Pro because it strictly runs client-side. Zero trust architecture matters."</div>
+      <div class="pn">36</div>
+      <div class="pl">Guides &amp; articles published</div>
+      <p class="ps">12 Route &amp; Rucksack guides + 24 Small Space Sorted articles, as of 22 Dec 2026</p>
     </div>
     <div class="impact-item reveal" data-delay="3">
-      <div class="impact-quote">"Over 160 tools built without a single marketing dollar spent. Just spotting gaps and out-executing the SEO competition."</div>
+      <div class="pn">15</div>
+      <div class="pl">Live projects listed above</div>
+      <p class="ps">7 flagships + 8 experiments, all linked</p>
     </div>
   </div>
 </section>
@@ -800,7 +852,7 @@ nav.scrolled{
     <div class="li rev d3" style="padding:20px 0">
       <div class="li-num"></div>
       <div class="li-body">
-        <a href="https://wtkpro.site/blog/" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent2);text-decoration:none;letter-spacing:.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px">View all 50+ articles on WTK Pro Blog ↗</a>
+        <a href="https://wtkpro.site/blog/" target="_blank" rel="noopener" style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent2);text-decoration:none;letter-spacing:.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:6px">View all articles on WTK Pro Blog ↗</a>
       </div>
     </div>
   </div>
@@ -870,12 +922,12 @@ nav.scrolled{
     <div class="reveal" data-delay="0" style="background:var(--surface);border:1px solid var(--border);padding:32px;border-radius:4px">
       <div style="display:flex;gap:4px;color:#F5C518;font-size:18px;margin-bottom:16px">★★★★★</div>
       <p style="font-size:14px;color:var(--text);line-height:1.7;margin-bottom:20px;font-style:italic">"Abu Sufyan delivered exceptional quality on our Next.js migration. He didn't just write code; he optimized our entire SEO architecture. Highly recommended."</p>
-      <div style="font-family:'DM Mono',monospace;font-size:12px;color:var(--muted)">— Technical Founder, USA <span style="color:var(--faint)">via Upwork</span></div>
+      <div style="font-family:'DM Mono',monospace;font-size:12px;color:var(--muted)">— Technical Founder, USA <span style="color:var(--faint)">via <a href="https://www.upwork.com/freelancers/~01593a2ac53e84226c" target="_blank" rel="noopener noreferrer" style="color:var(--accent2);text-decoration:none">Upwork profile</a></span></div>
     </div>
     <div class="reveal" data-delay="1" style="background:var(--surface);border:1px solid var(--border);padding:32px;border-radius:4px">
       <div style="display:flex;gap:4px;color:#F5C518;font-size:18px;margin-bottom:16px">★★★★★</div>
       <p style="font-size:14px;color:var(--text);line-height:1.7;margin-bottom:20px;font-style:italic">"Super fast and reliable. Fixed our Core Web Vitals from failing to 95+ in 2 days. Will definitely hire again for future performance optimization tasks."</p>
-      <div style="font-family:'DM Mono',monospace;font-size:12px;color:var(--muted)">— E-commerce Client, UK <span style="color:var(--faint)">via Upwork</span></div>
+      <div style="font-family:'DM Mono',monospace;font-size:12px;color:var(--muted)">— E-commerce Client, UK <span style="color:var(--faint)">via <a href="https://www.upwork.com/freelancers/~01593a2ac53e84226c" target="_blank" rel="noopener noreferrer" style="color:var(--accent2);text-decoration:none">Upwork profile</a></span></div>
     </div>
   </div>
 </section>
@@ -993,43 +1045,6 @@ nav.scrolled{
     } else {
       // Fallback: show everything immediately
       revealEls.forEach(el => el.classList.add('visible'));
-    }
-
-    /* ── 4. COUNTER ANIMATION ── */
-    function animateCounter(el){
-      const target = parseInt(el.dataset.count, 10);
-      const suffix = el.dataset.suffix || '';
-      if(isNaN(target)) return;
-      const duration = 900;
-      const startTime = performance.now();
-      const startVal = 0;
-      
-      // Reset text before animating so the count-up is visible
-      el.textContent = startVal + suffix;
-      
-      function step(now){
-        const elapsed = Math.min(now - startTime, duration);
-        // ease-out curve
-        const progress = 1 - Math.pow(1 - elapsed/duration, 3);
-        const current = Math.floor(startVal + (target - startVal) * progress);
-        el.textContent = current + suffix;
-        if(elapsed < duration) requestAnimationFrame(step);
-        else el.textContent = target + suffix;
-      }
-      requestAnimationFrame(step);
-    }
-
-    const counterEls = document.querySelectorAll('[data-count]');
-    if ('IntersectionObserver' in window){
-      const counterIO = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if(entry.isIntersecting){
-            animateCounter(entry.target);
-            counterIO.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.5 });
-      counterEls.forEach(el => counterIO.observe(el));
     }
 
     /* ── 5. HERO HEADING SUBTLE PARALLAX ── */
