@@ -46,3 +46,28 @@
     });
   });
 })();
+
+// Stat count-up on view (real numbers only, reduced-motion safe)
+(function(){
+  document.addEventListener('DOMContentLoaded',function(){
+    var els=document.querySelectorAll('.stat-n,.pn');
+    if(!els.length)return;
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting)return;io.unobserve(e.target);
+        var el=e.target,m=el.textContent.trim().match(/^(\d+)(\+?)$/);
+        if(!m)return;
+        var end=parseInt(m[1],10),suffix=m[2],start=null,dur=1100;
+        function step(ts){
+          if(!start)start=ts;
+          var p=Math.min((ts-start)/dur,1),ease=1-Math.pow(1-p,3);
+          el.textContent=Math.round(end*ease)+suffix;
+          if(p<1)requestAnimationFrame(step);else el.textContent=end+suffix;
+        }
+        requestAnimationFrame(step);
+      });
+    },{threshold:.4});
+    els.forEach(function(el){io.observe(el);});
+  });
+})();
