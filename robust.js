@@ -71,3 +71,29 @@
     els.forEach(function(el){io.observe(el);});
   });
 })();
+
+// Red neon hover: glow follows the pointer inside the hovered card.
+// Fine-pointer only; reduced-motion/touch keep the centred CSS fallback.
+(function(){
+  document.addEventListener('DOMContentLoaded',function(){
+    if(!matchMedia('(pointer: fine)').matches)return;
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var sel='.hero-stats .stat,.impact-item,.rev-card,.svc-card,.price-card,.belief,.maker-card,.flag-card,.exp-list li,.tl-item,.listing .li,.hero-index a,.exp-item,.proj-item,.edu-item,.skills-grid>div,.cta-wrap .cta-link';
+    document.querySelectorAll(sel).forEach(function(el){
+      var raf=0;
+      el.addEventListener('pointermove',function(ev){
+        if(raf)return;
+        raf=requestAnimationFrame(function(){
+          raf=0;
+          var r=el.getBoundingClientRect();
+          if(!r.width||!r.height)return;
+          el.style.setProperty('--mx',(((ev.clientX-r.left)/r.width)*100).toFixed(1)+'%');
+          el.style.setProperty('--my',(((ev.clientY-r.top)/r.height)*100).toFixed(1)+'%');
+        });
+      });
+      el.addEventListener('pointerleave',function(){
+        el.style.removeProperty('--mx');el.style.removeProperty('--my');
+      });
+    });
+  });
+})();

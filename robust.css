@@ -50,7 +50,7 @@ body>nav,.glass,.hero-stats .stat,.impact-item,.flag-grid,.exp-list,.beliefs,.tl
   background:var(--glass-strong);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow);border-radius:18px}
 @supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   body>nav,.glass,.hero-stats .stat,.impact-item,.flag-grid,.exp-list,.beliefs,.tl,.rev-card,.maker-card,.svc-card,.price-card,.listing,.exp-item,.proj-item,.skills-grid>div,.edu-item,.cta-link,.chip,.ltag,.proj-tag,.badge,.avail-badge{
-    background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}
+    background:var(--glass);-webkit-backdrop-filter:blur(11px) saturate(145%);backdrop-filter:blur(11px) saturate(145%)}
 }
 /* frame */
 .hero,.section,.stats,footer{max-width:var(--frame);margin:0 auto;padding-left:40px;padding-right:40px}
@@ -89,7 +89,7 @@ body>nav{position:sticky;top:12px;z-index:100;margin:12px auto 0;max-width:calc(
 .btn-dark{background:linear-gradient(180deg,#2bff8f,var(--parrot) 55%,var(--parrot-hover));color:var(--parrot-ink);box-shadow:var(--glow),inset 0 1px 0 rgba(255,255,255,.65)}
 .btn-dark:hover{background:linear-gradient(180deg,var(--parrot),var(--parrot-hover));color:var(--parrot-ink);transform:translateY(-2px);box-shadow:0 16px 38px rgba(0,200,83,.48),inset 0 1px 0 rgba(255,255,255,.65)}
 .btn-out{background:var(--glass-strong);border-color:var(--line-strong);color:var(--ink)}
-@supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.btn-out{background:var(--glass);-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%)}}
+@supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.btn-out{background:var(--glass);-webkit-backdrop-filter:blur(11px) saturate(145%);backdrop-filter:blur(11px) saturate(145%)}}
 .btn-out:hover{border-color:var(--link);color:var(--link);transform:translateY(-2px);box-shadow:var(--glow)}
 .btn-dark.done,.btn-out.done,.nav-hire.done{background:var(--success);border-color:var(--success);color:#fff!important;box-shadow:0 12px 30px rgba(0,122,51,.45)}
 html[data-theme="dark"] .btn-dark.done,html[data-theme="dark"] .btn-out.done,html[data-theme="dark"] .nav-hire.done{background:#007a33;color:#fff!important}
@@ -164,7 +164,7 @@ html[data-theme="dark"] .btn-dark.done,html[data-theme="dark"] .btn-out.done,htm
 /* principles — balanced full-width glass cards */
 .beliefs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px;background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 .belief{padding:24px;color:var(--muted);font-size:15px;background:var(--glass-strong);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow);border-radius:18px}
-@supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.belief{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%)}}
+@supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.belief{background:var(--glass);-webkit-backdrop-filter:blur(11px) saturate(145%);backdrop-filter:blur(11px) saturate(145%)}}
 .belief strong{display:block;color:var(--link);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:11px}
 /* build log + recent roles — full-width glass rows, no narrow columns */
 .tl{margin-top:22px;overflow:hidden}
@@ -209,7 +209,7 @@ a.li:hover .li-name{color:var(--link)}
 .contact-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 /* CTA band — glass over ambient, parrot pills */
 .cta-wrap{max-width:var(--frame);margin:0 auto 8px;border-radius:24px;background:var(--glass-strong);border:1px solid var(--glass-border);box-shadow:var(--glass-shadow)}
-@supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.cta-wrap{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%)}}
+@supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.cta-wrap{background:var(--glass);-webkit-backdrop-filter:blur(11px) saturate(145%);backdrop-filter:blur(11px) saturate(145%)}}
 .cta-inner{padding:64px 48px}
 .cta-h{font-size:clamp(34px,5vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.05;max-width:18ch}
 .cta-h em{font-style:normal;color:var(--link)}
@@ -368,7 +368,7 @@ html[data-theme="dark"] body::after{opacity:.07}
 /* stronger glass: deeper blur/saturate, gradient sheen border via layered background */
 @supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   body>nav,.glass,.hero-stats .stat,.impact-item,.flag-grid,.exp-list,.tl,.rev-card,.maker-card,.svc-card,.price-card,.listing,.exp-item,.proj-item,.skills-grid>div,.edu-item,.cta-link,.chip,.ltag,.proj-tag,.badge,.avail-badge,.belief,.cta-wrap,.btn-out{
-    -webkit-backdrop-filter:blur(24px) saturate(190%);backdrop-filter:blur(24px) saturate(190%)}
+    -webkit-backdrop-filter:blur(11px) saturate(145%);backdrop-filter:blur(11px) saturate(145%)}
 }
 body>nav{box-shadow:var(--glass-shadow),0 0 0 1px rgba(0,200,83,.18)}
 .nav-links a::after{height:3px;background:var(--parrot-grad);box-shadow:0 2px 10px rgba(0,230,118,.7)}
@@ -430,3 +430,79 @@ html[data-theme="dark"] ::-webkit-scrollbar-track{background:#040806}
 html[data-theme="dark"] ::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#00c853,#007a33);border-radius:99px;border:2px solid #040806}
 @media(prefers-reduced-motion:reduce){body::before{animation:none}.btn-dark::before,.nav-hire::before,.wa-float::before,.print-btn::before{display:none}}
 @media print{body::after{display:none}.hero-h em,.stat-n,.pn{background:none;color:#000}.sec-hdr .sec-num{background:none;box-shadow:none}}
+
+/* ===== RED NEON HOVER + LIGHTER BLUR (2026-12-22, Ryan review) =====
+   Ryan: degrade heavy blur to somewhat light; hovered card gets a red
+   ambient neon light as its background; everything else unchanged.
+   Blur: 24px/190% (prominence pass) -> 11px/145% everywhere above.
+   Red is hover/focus/active ambient ONLY — parrot system untouched. */
+:root{
+  --neon:255,45,85;--neon-core:#ff2d55;--neon-deep:#c40e3c;
+  --neon-wash:rgba(var(--neon),.12);--neon-wash-mid:rgba(var(--neon),.05);
+  --neon-border:rgba(var(--neon),.55);
+  --neon-shadow:0 20px 48px rgba(var(--neon),.30),0 0 26px rgba(var(--neon),.30),0 0 0 1px rgba(var(--neon),.38),inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 34px rgba(var(--neon),.10);
+}
+html[data-theme="dark"]{
+  --neon-wash:rgba(var(--neon),.26);--neon-wash-mid:rgba(var(--neon),.10);
+  --neon-border:rgba(var(--neon),.75);
+  --neon-shadow:0 24px 60px rgba(0,0,0,.55),0 0 38px rgba(var(--neon),.48),0 0 0 1px rgba(var(--neon),.55),inset 0 1px 0 rgba(255,220,228,.35),inset 0 0 44px rgba(var(--neon),.18);
+}
+/* card-like elements: pointer-tracked glow position (--mx/--my via robust.js,
+   centred fallback when JS/touch/reduced-motion) */
+.hero-stats .stat,.impact-item,.rev-card,.svc-card,.price-card,.belief,.maker-card,
+.flag-card,.exp-list li,.tl-item,.listing .li,.hero-index a,
+.exp-item,.proj-item,.edu-item,.skills-grid>div,.cta-wrap .cta-link{
+  --mx:50%;--my:50%;
+  transition:transform .25s ease,box-shadow .35s ease,border-color .35s ease,background-color .35s ease}
+.hero-stats .stat:hover,.hero-stats .stat:focus-within,.hero-stats .stat:active,
+.impact-item:hover,.impact-item:focus-within,.impact-item:active,
+.rev-card:hover,.rev-card:focus-within,.rev-card:active,
+.svc-card:hover,.svc-card:focus-within,.svc-card:active,
+.price-card:hover,.price-card:focus-within,.price-card:active,
+.belief:hover,.belief:focus-within,.belief:active,
+.maker-card:hover,.maker-card:focus-within,.maker-card:active,
+.exp-item:hover,.exp-item:focus-within,.exp-item:active,
+.proj-item:hover,.proj-item:focus-within,.proj-item:active,
+.edu-item:hover,.edu-item:focus-within,.edu-item:active,
+.skills-grid>div:hover,.skills-grid>div:focus-within,.skills-grid>div:active{
+  background-image:radial-gradient(420px circle at var(--mx) var(--my),var(--neon-wash),var(--neon-wash-mid) 46%,transparent 72%);
+  border-color:var(--neon-border);box-shadow:var(--neon-shadow)}
+/* rows inside glass panels: red ambient wash + inner bloom, no outer lift */
+.flag-card:hover,.flag-card:focus-within,.flag-card:active,
+.exp-list li:hover,.exp-list li:focus-within,.exp-list li:active,
+.tl-item:hover,.tl-item:focus-within,.tl-item:active,
+.listing .li:hover,.listing .li:focus-within,.listing .li:active,
+a.li:hover,a.li:focus-visible,a.li:active{
+  background-color:transparent;
+  background-image:radial-gradient(520px circle at var(--mx) var(--my),var(--neon-wash),var(--neon-wash-mid) 48%,transparent 74%);
+  box-shadow:inset 0 0 44px rgba(var(--neon),.14),inset 0 0 0 1px rgba(var(--neon),.30)}
+.flag-card.sponsor:hover,.flag-card.sponsor:focus-within{
+  background-image:radial-gradient(520px circle at var(--mx) var(--my),var(--neon-wash),var(--neon-wash-mid) 48%,transparent 74%),linear-gradient(90deg,rgba(0,230,118,.22),rgba(0,230,118,.06));
+  box-shadow:inset 5px 0 0 var(--parrot),inset 0 0 44px rgba(var(--neon),.16),inset 0 0 0 1px rgba(var(--neon),.34)}
+/* hero index + contact pills: compact red neon */
+.hero-index a:hover,.hero-index a:focus-visible,.hero-index a:active,
+.cta-wrap .cta-link:hover,.cta-wrap .cta-link:focus-visible,.cta-wrap .cta-link:active{
+  background-image:radial-gradient(260px circle at var(--mx) var(--my),var(--neon-wash),transparent 72%);
+  border-color:var(--neon-border);color:var(--ink);
+  box-shadow:0 14px 34px rgba(var(--neon),.30),0 0 22px rgba(var(--neon),.32),0 0 0 1px rgba(var(--neon),.36)}
+/* featured pricing keeps elevation, gains neon bloom on hover */
+.price-card.popular:hover,.price-card.popular:focus-within{
+  box-shadow:var(--neon-shadow),0 30px 70px rgba(0,200,83,.30)}
+@media(hover:none){
+  /* touch: no stuck hover glow; tap (:active) and focus still light up */
+  .hero-stats .stat:hover,.impact-item:hover,.rev-card:hover,.svc-card:hover,
+  .price-card:hover,.belief:hover,.maker-card:hover,.flag-card:hover,
+  .exp-list li:hover,.tl-item:hover,.listing .li:hover,.hero-index a:hover,
+  .exp-item:hover,.proj-item:hover,.edu-item:hover,.skills-grid>div:hover,
+  .cta-wrap .cta-link:hover{background-image:none;box-shadow:var(--glass-shadow);border-color:var(--glass-border)}
+  .flag-card:hover,.exp-list li:hover,.tl-item:hover,.listing .li:hover{box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-stats .stat,.impact-item,.rev-card,.svc-card,.price-card,.belief,.maker-card,
+  .flag-card,.exp-list li,.tl-item,.listing .li,.hero-index a,
+  .exp-item,.proj-item,.edu-item,.skills-grid>div,.cta-wrap .cta-link{transition:none}
+}
+@media print{
+  .hero-stats .stat,.impact-item,.rev-card,.svc-card,.price-card,.belief,.maker-card,
+  .exp-item,.proj-item,.edu-item,.skills-grid>div{background-image:none;box-shadow:none}
+}
