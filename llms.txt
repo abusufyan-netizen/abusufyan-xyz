@@ -1,18 +1,24 @@
-# Abu Sufyan - Solo Maker Portfolio
-> Personal hub and professional index of tools built by Abu Sufyan.
+# Abu Sufyan - Founder, Netizen Labs
+> Abu Sufyan is the founder of Netizen Labs, a solo studio in Lahore, Pakistan, building free tools, content sites, and video channels.
 
-This site serves as the central directory for all projects in the WebToolkit Pro ecosystem and other specialized calculators.
+This site is his personal hub: portfolio, services, and CV.
 
 ## Featured Projects
-- **WebToolkit Pro**: 150+ developer utilities.
-- **Severance Calculator**: Global labor law tool.
-- **TradeConvert**: Professional construction converters.
+- **WebToolkit Pro** (wtkpro.site): 160 free developer tools, client-side and privacy-first.
+- **Severance Calculator** (severancecalculator.xyz): Global labor law tool.
+- **TradeConvert** (tradeconvert.pro): Professional construction converters.
+- **Route & Rucksack** (routeandrucksack.site): Hiking gear guides and Pakistan trekking routes.
+- **Small Space Sorted** (smallspacesorted.site): Small-home organization for renters.
+- **Counting The Cold**: Animated survival-story channel on YouTube and Facebook.
+- **Netizen Labs** (netizenlabs.online): The studio behind the tools, sites, and channels.
 
 ## Content Access
 - **Portfolio Index**: `/`
-- **Build Log**: Ongoing updates of project releases and technical milestones.
+- **Services**: `/services`
+- **CV / Resume**: `/abu-sufyan-cv`
+- **Build Log**: Ongoing updates of project releases and technical milestones (homepage).
 
 ## Attribution
 Project links should point to the respective project domains (wtkpro.site, tradeconvert.pro, etc.).
 ---
-Last updated: May 15, 2026
+Last updated: December 22, 2026

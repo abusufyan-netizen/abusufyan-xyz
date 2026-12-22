@@ -5,19 +5,55 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data:;" }
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data:;"
+        }
       ]
     }
   ],
-  "rewrites": [
-    { "source": "/tools", "destination": "/" },
-    { "source": "/writing", "destination": "/" },
-    { "source": "/about", "destination": "/" },
-    { "source": "/resume", "destination": "/" },
-    { "source": "/proof", "destination": "/" },
-    { "source": "/contact", "destination": "/" }
+  "redirects": [
+    {
+      "source": "/tools",
+      "destination": "/#tools",
+      "statusCode": 301
+    },
+    {
+      "source": "/writing",
+      "destination": "/#writing",
+      "statusCode": 301
+    },
+    {
+      "source": "/about",
+      "destination": "/#about",
+      "statusCode": 301
+    },
+    {
+      "source": "/resume",
+      "destination": "/#resume",
+      "statusCode": 301
+    },
+    {
+      "source": "/proof",
+      "destination": "/#proof",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "statusCode": 301
+    }
   ]
 }
