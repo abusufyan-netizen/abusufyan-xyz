@@ -99,7 +99,7 @@
 })();
 
 // Mobile menu (2026-12-24, approved demo): slim bar + hamburger + full-screen
-// glass overlay at <=860px. Built from the existing nav links so every page
+// glass overlay at <=1100px (tablet included, no nav wrap). Built from the existing nav links so every page
 // (index, services, CV) stays in sync; desktop markup/behaviour untouched.
 (function(){
   document.addEventListener('DOMContentLoaded',function(){
@@ -172,7 +172,7 @@
       a.addEventListener('click',function(){if(open)setMenu(false,false);});
     });
     window.addEventListener('resize',function(){
-      if(window.innerWidth>860&&open)setMenu(false,false);
+      if(window.innerWidth>1100&&open)setMenu(false,false);
     });
   });
 })();

@@ -510,7 +510,7 @@ a.li:hover,a.li:focus-visible,a.li:active{
 /* ===== MOBILE MENU (2026-12-24, Ryan approved demo abusufyan-mobile-navbar-demo) =====
    Small viewport: slim 60px bar (brand + hamburger, never wraps), full-screen
    glass overlay, parrot #00E676 / blur 11px / red-neon #FF2D55 hover.
-   Desktop (>860px) unchanged. Burger/overlay injected by robust.js;
+   Desktop (>1100px) unchanged; tablet gets hamburger so Hire never wraps. Burger/overlay injected by robust.js;
    links only leave the bar once JS has built the menu (body.menu-ready). */
 .nav-burger{display:none;margin-left:auto;width:44px;height:44px;flex:none;border-radius:50%;cursor:pointer;
   border:1px solid rgba(0,230,118,.45);background:rgba(0,230,118,.08);position:relative;padding:0;
@@ -569,7 +569,7 @@ body.menu-open .menu-overlay .ofoot{opacity:1;transform:none}
 .menu-overlay .ofoot .theme-toggle:hover{border-color:#ff2d55;color:#ff2d55}
 /* CV page has no nav: injected bar is mobile-only, desktop/print untouched */
 body>nav.nav-cv{display:none}
-@media(max-width:860px){
+@media(max-width:1100px){
   body.menu-ready>nav{height:60px;min-height:60px;flex-wrap:nowrap;top:8px;margin:8px 10px 0;padding:0 8px 0 16px;gap:10px}
   body.menu-ready .nav-links{display:none}
   body.menu-ready .nav-brand small{display:none}
